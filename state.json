@@ -739,10 +739,6 @@
     "school": "Pennsylvania College of Technology"
    },
    {
-    "num": "29",
-    "school": "Iowa State Univ"
-   },
-   {
     "num": "30",
     "school": "Youngstown State Univ"
    },
@@ -1041,6 +1037,10 @@
    {
     "num": "237",
     "school": "Escola Politécnica da Universidade de São Paulo"
+   },
+   {
+    "num": "239",
+    "school": "Universidade Tecnológica Federal do Paraná Campus Curitiba"
    }
   ],
   "waitlist": [
@@ -1191,5 +1191,5 @@
    }
   ]
  },
- "_heartbeat": "2026-11"
+ "_heartbeat": "2026-12"
 }
