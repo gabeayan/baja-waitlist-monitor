@@ -234,10 +234,6 @@
     "school": "UQTR Drummondville"
    },
    {
-    "num": "80",
-    "school": "San Jose State University"
-   },
-   {
     "num": "83",
     "school": "Liberty Univ"
    },
@@ -402,6 +398,10 @@
     "school": "K J Somaiya School Of Engineering"
    },
    {
+    "num": "193",
+    "school": "Abilene Christian University"
+   },
+   {
     "num": "199",
     "school": "Bradley Univ"
    },
@@ -443,11 +443,6 @@
    }
   ],
   "waitlist": [
-   {
-    "pos": "40",
-    "num": "193",
-    "school": "Abilene Christian University"
-   },
    {
     "pos": "41",
     "num": "46",
