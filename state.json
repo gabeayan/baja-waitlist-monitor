@@ -334,10 +334,6 @@
     "school": "Lipscomb Univ"
    },
    {
-    "num": "141",
-    "school": "Olivet Nazarene Univ"
-   },
-   {
     "num": "144",
     "school": "Univ of Texas - Austin"
    },
@@ -434,6 +430,10 @@
     "school": "South Dakota State Univ"
    },
    {
+    "num": "217",
+    "school": "Manipal Institute of Tech"
+   },
+   {
     "num": "218",
     "school": "Murray State Univ"
    },
@@ -443,11 +443,6 @@
    }
   ],
   "waitlist": [
-   {
-    "pos": "43",
-    "num": "217",
-    "school": "Manipal Institute of Tech"
-   },
    {
     "pos": "45",
     "num": "204",
