@@ -146,6 +146,10 @@
     "school": "North Carolina A & T State Univ"
    },
    {
+    "num": "46",
+    "school": "Cincinnati State Technical Comm College"
+   },
+   {
     "num": "47",
     "school": "Univ of Missouri - Kansas City"
    },
@@ -164,6 +168,10 @@
    {
     "num": "51",
     "school": "Western New England University"
+   },
+   {
+    "num": "56",
+    "school": "IPN - UPIITA"
    },
    {
     "num": "57",
@@ -196,10 +204,6 @@
    {
     "num": "68",
     "school": "Manhattan College"
-   },
-   {
-    "num": "69",
-    "school": "ITESM - Campus Guadalajara"
    },
    {
     "num": "70",
@@ -398,10 +402,6 @@
     "school": "K J Somaiya School Of Engineering"
    },
    {
-    "num": "193",
-    "school": "Abilene Christian University"
-   },
-   {
     "num": "199",
     "school": "Bradley Univ"
    },
@@ -443,16 +443,6 @@
    }
   ],
   "waitlist": [
-   {
-    "pos": "41",
-    "num": "46",
-    "school": "Cincinnati State Technical Comm College"
-   },
-   {
-    "pos": "42",
-    "num": "56",
-    "school": "IPN - UPIITA"
-   },
    {
     "pos": "43",
     "num": "217",
