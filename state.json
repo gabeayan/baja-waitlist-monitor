@@ -454,11 +454,6 @@
     "school": "Univ of Calif - Irvine"
    },
    {
-    "pos": "47",
-    "num": "216",
-    "school": "Universidad Nacional de Ingeniería"
-   },
-   {
     "pos": "48",
     "num": "18",
     "school": "North Carolina State Univ - Raleigh"
@@ -564,11 +559,6 @@
     "school": "York University"
    },
    {
-    "pos": "71",
-    "num": "122",
-    "school": "Univ of Pittsburgh - Johnstown"
-   },
-   {
     "pos": "72",
     "num": "132",
     "school": "Univ of Calif - San Diego"
@@ -577,11 +567,6 @@
     "pos": "73",
     "num": "228",
     "school": "Univ of Toronto"
-   },
-   {
-    "pos": "74",
-    "num": "231",
-    "school": "Univ of Wisconsin - Milwaukee"
    },
    {
     "pos": "75",
@@ -1065,11 +1050,6 @@
     "school": "Univ of Illinois - Chicago"
    },
    {
-    "pos": "26",
-    "num": "122",
-    "school": "Univ of Pittsburgh - Johnstown"
-   },
-   {
     "pos": "27",
     "num": "93",
     "school": "Olin College of Engineering"
@@ -1090,19 +1070,9 @@
     "school": "Univ of Toronto"
    },
    {
-    "pos": "32",
-    "num": "229",
-    "school": "Northern Michigan Univ"
-   },
-   {
     "pos": "33",
     "num": "230",
     "school": "Southern Illinois Univ at Carbondale"
-   },
-   {
-    "pos": "34",
-    "num": "231",
-    "school": "Univ of Wisconsin - Milwaukee"
    },
    {
     "pos": "35",
