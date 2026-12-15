@@ -170,16 +170,8 @@
     "school": "Western New England University"
    },
    {
-    "num": "56",
-    "school": "IPN - UPIITA"
-   },
-   {
     "num": "57",
     "school": "South Dakota School of Mines & Tech"
-   },
-   {
-    "num": "59",
-    "school": "ITESM - Queretaro"
    },
    {
     "num": "60",
@@ -188,6 +180,10 @@
    {
     "num": "61",
     "school": "Michigan Tech Univ"
+   },
+   {
+    "num": "62",
+    "school": "Univ of Calif - Irvine"
    },
    {
     "num": "65",
@@ -402,6 +398,10 @@
     "school": "Bradley Univ"
    },
    {
+    "num": "204",
+    "school": "Univ of Memphis"
+   },
+   {
     "num": "205",
     "school": "Quinnipiac University"
    },
@@ -443,16 +443,6 @@
    }
   ],
   "waitlist": [
-   {
-    "pos": "45",
-    "num": "204",
-    "school": "Univ of Memphis"
-   },
-   {
-    "pos": "46",
-    "num": "62",
-    "school": "Univ of Calif - Irvine"
-   },
    {
     "pos": "48",
     "num": "18",
