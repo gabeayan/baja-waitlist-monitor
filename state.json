@@ -66,6 +66,10 @@
     "school": "California Polytechnic State Univ-SLO"
    },
    {
+    "num": "18",
+    "school": "North Carolina State Univ - Raleigh"
+   },
+   {
     "num": "20",
     "school": "Georgia Institute of Technology"
    },
@@ -398,10 +402,6 @@
     "school": "Bradley Univ"
    },
    {
-    "num": "204",
-    "school": "Univ of Memphis"
-   },
-   {
     "num": "205",
     "school": "Quinnipiac University"
    },
@@ -443,11 +443,6 @@
    }
   ],
   "waitlist": [
-   {
-    "pos": "48",
-    "num": "18",
-    "school": "North Carolina State Univ - Raleigh"
-   },
    {
     "pos": "49",
     "num": "177",
